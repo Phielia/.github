@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://phielia.com"><img src="assets/banner.png" width="100%" alt="Phielia — The decision engine. For enterprise sales." /></a>
+  <a href="https://phielia.com"><img src="https://raw.githubusercontent.com/Phielia/.github/main/assets/banner.png" width="100%" alt="Phielia — The decision engine. For enterprise sales." /></a>
   <br><br>
-  <a href="https://phielia.com"><img src="assets/website.svg" width="30" alt="Website" /></a>  
-  <a href="https://www.linkedin.com/company/phielia/"><img src="assets/linkedin.svg" width="30" alt="LinkedIn" /></a>  
-  <a href="https://x.com/phieliaco"><img src="assets/x.svg" width="30" alt="X" /></a>
+  <a href="https://phielia.com"><img src="https://raw.githubusercontent.com/Phielia/.github/main/assets/website.svg" width="30" alt="Website" /></a>  
+  <a href="https://www.linkedin.com/company/phielia/"><img src="https://raw.githubusercontent.com/Phielia/.github/main/assets/linkedin.svg" width="30" alt="LinkedIn" /></a>  
+  <a href="https://x.com/phieliaco"><img src="https://raw.githubusercontent.com/Phielia/.github/main/assets/x.svg" width="30" alt="X" /></a>
 </div>
 
 Phielia
